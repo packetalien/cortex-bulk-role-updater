@@ -1,0 +1,6 @@
+email,role_name,group_name
+alice.analyst@example.com,template-demo-role,TEMPLATE-DEMO-GROUP
+bob.viewer@example.com,template-demo-role,TEMPLATE-DEMO-GROUP
+carol.admin@example.invalid,template-demo-role,TEMPLATE-DEMO-GROUP
+dana.ops@company.example,template-demo-role,TEMPLATE-DEMO-GROUP
+erik.contractor@partner.example,template-demo-role,TEMPLATE-DEMO-GROUP

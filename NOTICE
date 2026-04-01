@@ -1,0 +1,13 @@
+Cortex bulk user role updater
+Copyright 2026 The cortex-bulk-user-editor contributors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This project is community-maintained sample tooling that calls public Palo Alto
+Networks Cortex APIs. It is NOT an official product, service, or supported
+offering of Palo Alto Networks, Inc. Palo Alto Networks, Cortex, AgentiX, XDR,
+and XSIAM are trademarks of Palo Alto Networks, Inc. Use of those names
+here describes API compatibility only.
+
+Third-party Python dependencies are listed in requirements.txt and are subject
+to their own licenses.
